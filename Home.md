@@ -7,7 +7,7 @@ hello <br>
 * hello <br>
 
 0. hi
-2. hi2
+2. hi2 // comment
 
-1. hi <br>
+1. hi <br> //
 2. hi2 <br>
